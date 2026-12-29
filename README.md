@@ -1,6 +1,6 @@
 # Natural-laminar-flow airfoils against NACA 2412
 
-**Comparative aerodynamic analysis · NACA 63-215 and NACA 64-210 against NACA 2412 · about 44 % higher L/D at cruise**
+**Comparative aerodynamic analysis · NACA 63-215 and NACA 64-210 against NACA 2412 · about 44 % higher peak L/D**
 
 `XFLR5 (XFoil)` · `lifting line theory` · `vortex lattice method`
 
@@ -16,7 +16,7 @@ A comparison of a conventional NACA 2412 section with two natural-laminar-flow s
 
 | Metric | Value |
 |---|---|
-| L/D at cruise | NACA 63-215: 67.3 against NACA 2412: 46.8, about 44 % higher |
+| Peak L/D | NACA 63-215: 67.3 (at 4°) against NACA 2412: 46.8 (at 5°), about 44 % higher |
 | Drag at cruise (4° angle of attack) | Cd 0.01158 against 0.01589, about 27 % lower |
 | Reynolds numbers | 500 000 to 3 000 000 |
 | Angle-of-attack sweep | −5° to +20° |
