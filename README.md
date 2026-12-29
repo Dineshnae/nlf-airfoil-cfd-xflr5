@@ -6,6 +6,8 @@
 
 [Technical report and portfolio (PDF)](./Dinesh_Natarajan_Portfolio_NLF_Airfoil_CFD.pdf)
 
+> Correction, 29 December 2026: the PDF gives the drag reduction at cruise as 42 %. The drag coefficients in its own table (0.01158 against 0.01589) give 27 %, the value used on this page.
+
 ## Summary
 
 A comparison of a conventional NACA 2412 section with two natural-laminar-flow sections at cruise conditions, from 2D viscous polars to a 3D wing with longitudinal stability derivatives. The question was how much drag a laminar-flow section buys at the cruise lift coefficient of a light aircraft, and what it costs in pitching moment and stability.
@@ -15,7 +17,7 @@ A comparison of a conventional NACA 2412 section with two natural-laminar-flow s
 | Metric | Value |
 |---|---|
 | L/D at cruise | NACA 63-215: 67.3 against NACA 2412: 46.8, about 44 % higher |
-| Drag at cruise | about 42 % lower |
+| Drag at cruise (4° angle of attack) | Cd 0.01158 against 0.01589, about 27 % lower |
 | Reynolds numbers | 500 000 to 3 000 000 |
 | Angle-of-attack sweep | −5° to +20° |
 | 3D wing | 12 m span, aspect ratio 8 |
