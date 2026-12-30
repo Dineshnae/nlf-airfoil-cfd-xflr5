@@ -1,0 +1,31 @@
+name: Verify the airfoil study
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  numbers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Evaluate the stored polars again
+        run: python3 scripts/checks.py data && python3 scripts/wing.py data && git diff --exit-code -- data
+      - name: Compare the results quoted in the README with the data
+        run: python3 -m unittest discover -s tests -v
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install XFOIL
+        run: sudo apt-get update -q && sudo apt-get install -y -q xfoil gcc
+      - name: Run four polars again and compare them with the stored points
+        run: |
+          gcc -shared -fPIC -o nofpe.so scripts/nofpe.c
+          python3 scripts/rerun_sample.py /usr/bin/xfoil data --preload "$PWD/nofpe.so"

@@ -1,0 +1,13 @@
+section,re_million,cl_max,alpha,part_of_check_6,source
+2412,3.1,1.60,15.3,yes,NACA TR 824 plot
+63-215,3,1.42,14.4,yes,Risoe-R-1280 figure 7
+2412,5.7,1.68,15.8,no,NACA TR 824 plot
+2412,8.9,1.67,16.5,no,NACA TR 824 plot
+2415,3,1.41,14.0,no,NACA TR 824 plot
+2415,6,1.59,16.1,no,NACA TR 824 plot
+2415,9,1.63,16.1,no,NACA TR 824 plot
+63-212,3,1.54,15.5,no,NACA TR 824 plot
+63-212,6,1.58,14.4,no,NACA TR 824 plot
+63-212,9,1.63,14.3,no,NACA TR 824 plot
+63-215,6,1.60,15.4,no,NACA TR 824 plot
+63-215,9,1.62,15.4,no,NACA TR 824 plot
